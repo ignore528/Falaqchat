@@ -1,4 +1,4 @@
-from config import OWNER_USERNAME, FeelingsXyz
+from config import OWNER_USERNAME, FEELINGSXYZ
 from ISTKHAR_CHATBOT import ISTKHAR_CHATBOT
 from pyrogram import Client, filters
 
