@@ -1,4 +1,4 @@
-from config import OWNER_USERNAME, SUPPORT_GRP
+from config import OWNER_USERNAME, FEELINGSXYZ
 from ISTKHAR_CHATBOT import ISTKHAR_CHATBOT
 from pyrogram import Client, filters
 
@@ -14,7 +14,7 @@ START = """**
 
 
 ╔═════════════════╗
-║ ➻**ʟᴏᴠᴇ ᴡɪᴛʜ** ➪ [𓆰⎯꯭꯭‌༎𝅃꯭꯭᳚]꯭ ⃪꯭ 𝐈꯭꯭ѕ꯭꯭፝֠֩‌тк꯭꯭н፝֠֩‌α꯭꯭я꯭꯭𝅃꯭᳚‐꯭꯭»꯭꯭.꯭⟶᯦꯭꯭꯭🇮🇳꯭꯭〞](https://t.me/THUNDERDEVS)               
+║ ➻**ʟᴏᴠᴇ ᴡɪᴛʜ** ➪ [ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭꯭꯭꯭𝐈 ɢ ꯭ɴ ꯭o꯭꯭ ʀ ꯭ᴇ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ㅤ](https://t.me/FEELINGSXYZ)               
 ╚═════════════════╝
 
 ➲ ᴀᴅᴅ ᴍᴇ ɪɴ ɢʀᴏᴜᴩꜱ ᴛᴏ ᴜꜱᴇ ꜰᴇᴀᴛᴜʀᴇꜱ.
@@ -61,7 +61,7 @@ CHATBOT_READ = f"""**
 ➲ ᴀᴅᴅ ᴍᴇ ɪɴ ɢʀᴏᴜᴩꜱ ᴛᴏ ᴜꜱᴇ ꜰᴇᴀᴛᴜʀᴇꜱ.
 **"""
 
-SOURCE_READ = f"**ʜᴇʏ, ᴛʜᴇ [{ISTKHAR_CHATBOT.name}](https://t.me/{ISTKHAR_CHATBOT.username}) ɪs ɴᴇᴡ ᴘᴏᴡᴇʀғᴜʟʟ ᴄʜᴀᴛʙᴏᴛ ᴏғ ᴡʜᴏʟᴇ ᴛᴇʟᴇɢʀᴀᴍ.**\n\n**ᴘʟᴇᴀsᴇ ᴅᴏɴᴀᴛᴇ ᴛʜᴇ ᴅᴇᴠʟᴏᴘᴇʀ ᴛᴏ ᴍᴀɪɴᴛᴀɪɴ ᴛʜᴇ ᴘʀᴏɪᴇᴄᴛs**\n\n**──────────────────**\n\n**ʜᴇʀᴇ ɪs ᴛʜᴇ ǫʀ [ᴅᴏɴᴀᴛᴇ ʜᴇʀᴇ](https://t.me/RishuQR/8)**\n\n**──────────────────**\n\n**ɪғ ʏᴏᴜ ғᴀᴄᴇ ᴀɴʏ ᴘʀᴏʙʟᴇᴍ ᴛʜᴇɴ ᴄᴏɴᴛᴀᴄᴛ ᴀᴛ [sᴜᴘᴘᴏʀᴛ ᴄʜᴀᴛ](https://t.me/{SUPPORT_GRP})..\n\n<b>||ʟᴏᴠᴇ ᴡɪᴛʜ ➪ [𓆰⎯꯭꯭‌༎𝅃꯭꯭᳚]꯭ ⃪꯭ 𝐈꯭꯭ѕ꯭꯭፝֠֩‌тк꯭꯭н፝֠֩‌α꯭꯭я꯭꯭𝅃꯭᳚‐꯭꯭»꯭꯭.꯭⟶᯦꯭꯭꯭🇮🇳꯭꯭〞](https://t.me/THUNDERDEVS) **||</b>"
+SOURCE_READ = f"**ʜᴇʏ, ᴛʜᴇ [{ISTKHAR_CHATBOT.name}](https://t.me/{ISTKHAR_CHATBOT.username}) ɪs ɴᴇᴡ ᴘᴏᴡᴇʀғᴜʟʟ ᴄʜᴀᴛʙᴏᴛ ᴏғ ᴡʜᴏʟᴇ ᴛᴇʟᴇɢʀᴀᴍ.**\n\n**ᴘʟᴇᴀsᴇ ᴅᴏɴᴀᴛᴇ ᴛʜᴇ ᴅᴇᴠʟᴏᴘᴇʀ ᴛᴏ ᴍᴀɪɴᴛᴀɪɴ ᴛʜᴇ ᴘʀᴏɪᴇᴄᴛs**\n\n**──────────────────**\n\n**ʜᴇʀᴇ ɪs ᴛʜᴇ ǫʀ [ᴅᴏɴᴀᴛᴇ ʜᴇʀᴇ](https://t.me/BJPMC/8)**\n\n**──────────────────**\n\n**ɪғ ʏᴏᴜ ғᴀᴄᴇ ᴀɴʏ ᴘʀᴏʙʟᴇᴍ ᴛʜᴇɴ ᴄᴏɴᴛᴀᴄᴛ ᴀᴛ [sᴜᴘᴘᴏʀᴛ ᴄʜᴀᴛ](https://t.me/{SUPPORT_GRP})..\n\n<b>||ʟᴏᴠᴇ ᴡɪᴛʜ ➪ [ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭꯭꯭꯭𝐈 ɢ ꯭ɴ ꯭o꯭꯭ ʀ ꯭ᴇ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ㅤ](https://t.me/FEELINGSXYZ) **||</b>"
 
 ADMIN_READ = f"sᴏᴏɴ"
 
