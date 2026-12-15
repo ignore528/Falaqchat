@@ -1,6 +1,6 @@
 from pyrogram.types import InlineKeyboardButton
 
-from config import FeelingsXyz, UPDATE_CHNL
+from config import FeelingsXyz, starkxoz
 from ISTKHAR_CHATBOT import OWNER, ISTKHAR_CHATBOT
 
 
@@ -138,7 +138,7 @@ ABOUT_BTN = [
         InlineKeyboardButton(text="❍ 𝐎ᴡɴᴇʀ ❍", user_id=OWNER),
     ],
     [
-        InlineKeyboardButton(text="❍ 𝐔ᴘᴅᴀᴛᴇ ❍", url=f"https://t.me/{UPDATE_CHNL}"),
+        InlineKeyboardButton(text="❍ 𝐔ᴘᴅᴀᴛᴇ ❍", url=f"https://t.me/{starkxoz}"),
         InlineKeyboardButton(text="❍ 𝐁ᴀᴄᴋ ❍", callback_data="BACK"),
     ],
 ]
