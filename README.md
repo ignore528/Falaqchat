@@ -11,7 +11,7 @@
     ─「 ᴅᴇᴩʟᴏʏ ᴏɴ ʜᴇʀᴏᴋᴜ 」─
 </h3>
 
-<p align="center"><a href="https://dashboard.heroku.com/new?template=https://github.com/TEAM-ISTKHAR/ISTKHAR_CHATBOTV2"> <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-cyan?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
+<p align="center"><a href="https://dashboard.heroku.com/new?template=https://github.com/ignore528/Falaqchat"> <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-cyan?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
 
 <h4 align="center">
     ─「 ᴅᴇᴩʟᴏʏ ᴏɴ ʟᴏᴄᴀʟ ʜᴏsᴛ/ᴠᴘs 」─
@@ -47,7 +47,7 @@ Press `Ctrl+C` when you're done with editing env and `:wq` to save the env<br>
 <p align="center"><a href="https://t.me/FeelingsXyz"> <img src="https://img.shields.io/badge/Join-SUPPORT%20CHANNEL-black?style=for-the-badge&logo=Telegram" width="220" height="38.5"/></a></p>
 
 <h3 align="center">──「 ʀᴇᴘᴏ sᴛᴀᴛs 」──</h3>
-<a href="https://github.com/TEAM-ISTKHAR/ISTKHAR_CHATBOTV2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rishubot&repo=ISTKHAR_CHATBOT&theme=chartreuse-dark"></a>
+<a href="https://github.com/ignore528/Falaqchat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rishubot&repo=ISTKHAR_CHATBOT&theme=chartreuse-dark"></a>
 
-
+#https://github.com/TEAM-ISTKHAR/ISTKHAR_CHATBOTV2
 
