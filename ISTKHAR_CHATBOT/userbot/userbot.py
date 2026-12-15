@@ -24,10 +24,10 @@ class Userbot(Client):
         if config.STRING1:
             await self.one.start()
             try:
-                await self.one.join_chat("THUNDERDEVS")
-                await self.one.join_chat("ll_ISTKHAR_BABY")
-                await self.one.join_chat("THUNDER_SUPPROT")
-                await self.one.join_chat("THUNDER_SUPPROT")
+                await self.one.join_chat("FeelingsXyz")
+                await self.one.join_chat("bjpmc")
+                await self.one.join_chat("starkxoz")
+                await self.one.join_chat("starkxoz")
 
             except:
                 pass
