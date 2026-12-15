@@ -1,6 +1,5 @@
 from os import getenv
-FEELINGSXYZ = SUPPORT_GRP
-STARKXOZ = UPDATE_CHNL
+
 from dotenv import load_dotenv
 
 load_dotenv()
