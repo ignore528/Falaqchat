@@ -1,4 +1,4 @@
-<h1 align="center">「 ɪsᴛᴋʜᴀʀ ᴄʜᴀᴛʙᴏᴛ   」
+<h1 align="center">「 𝐅𝐚𝐥𝐚𝐪 𝐂𝐡𝐚𝐭𝐛𝐨𝐭 」
 
 <h2 align="center">
     ──「 ᴄʜᴀᴛʙᴏᴛ 」──
