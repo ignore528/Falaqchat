@@ -349,7 +349,7 @@ async def ping(_, message: Message):
 
     ms = (datetime.now() - start).microseconds / 1000
     await loda.edit_text(
-        text=f"нey вαву!!\n{ISTKHAR_CHATBOT.name} ᴄʜᴀᴛʙᴏᴛ ιѕ alιve  αnd worĸιng ғιne wιтн a pιng oғ\n\n**➥** `{ms}` ms\n**➲ ᴄᴘᴜ:** {CPU}\n**➲ ʀᴀᴍ:** {RAM}\n**➲ ᴅɪsᴋ:** {DISK}\n**➲ ᴜᴘᴛɪᴍᴇ »** {UP}\n\n<b>||** ⋆ʟᴏᴠᴇ ᴡɪᴛʜ⋆ [ ꯭𓆰꯭꯭♔꯭꯭𝐕ɪ֟፝‌꯭ᴘ꯭ 𝗜꯭ꜱ꯭ᴛ꯭ᴋ꯭ʜ꯭ᴀ꯭ʀ⃪꯭⍣꯭꯭𓆪꯭🝐](https://t.me/{OWNER_USERNAME}) **||</b>",
+        text=f"нey вαву!!\n{ISTKHAR_CHATBOT.name} ᴄʜᴀᴛʙᴏᴛ ιѕ alιve  αnd worĸιng ғιne wιтн a pιng oғ\n\n**➥** `{ms}` ms\n**➲ ᴄᴘᴜ:** {CPU}\n**➲ ʀᴀᴍ:** {RAM}\n**➲ ᴅɪsᴋ:** {DISK}\n**➲ ᴜᴘᴛɪᴍᴇ »** {UP}\n\n<b>||** ⋆ʟᴏᴠᴇ ᴡɪᴛʜ⋆ [  ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭꯭꯭꯭𝐈 ɢ ꯭ɴ ꯭o꯭꯭ ʀ ꯭ᴇ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ ꯭ㅤ](https://t.me/{BJPMC}) **||</b>",
         reply_markup=InlineKeyboardMarkup(PNG_BTN),
     )
     if message.chat.type == ChatType.PRIVATE:
