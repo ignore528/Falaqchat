@@ -1,6 +1,6 @@
 from pyrogram.types import InlineKeyboardButton
 
-from config import FeelingsXyz, starkxoz
+from config import FEELINGSXYZ, STARKXOZ
 from ISTKHAR_CHATBOT import OWNER, ISTKHAR_CHATBOT
 
 
